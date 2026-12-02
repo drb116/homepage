@@ -538,6 +538,17 @@
     "manual": false
   },
   {
+    "title": "Creamy Mushrooms and Gnocchi",
+    "href": "/recipes/creamy-mushrooms-and-gnocchi.html",
+    "section": "🍽️ Dinners",
+    "category": [
+      "Pasta",
+      "Comfort"
+    ],
+    "effort": "medium",
+    "manual": false
+  },
+  {
     "title": "Cheesy Gnocchi with Corn and Pesto",
     "href": "/recipes/cheesy-gnocchi.html",
     "section": "🍽️ Dinners",
@@ -703,19 +714,6 @@
       "Other"
     ],
     "effort": "quick",
-    "manual": true
-  },
-  {
-    "title": "Mexican Lasagna",
-    "href": "",
-    "section": "🍽️ Dinners",
-    "category": [
-      "Other",
-      "Mexican",
-      "Comfort",
-      "Casserole"
-    ],
-    "effort": "medium",
     "manual": true
   },
   {
