@@ -1,0 +1,393 @@
+[
+  {
+    "id": "sweet-italian",
+    "name": "Sweet Italian",
+    "baseMeatGrams": 1000,
+    "meat": [
+      {
+        "name": "Pork, including fat",
+        "amount": 1000,
+        "unit": "g"
+      }
+    ],
+    "ingredients": [
+      {
+        "name": "Kosher salt",
+        "amount": 18,
+        "unit": "g"
+      },
+      {
+        "name": "Black pepper",
+        "amount": 2.2,
+        "unit": "g"
+      },
+      {
+        "name": "Crushed fennel seeds",
+        "amount": 4,
+        "unit": "g"
+      },
+      {
+        "name": "Minced garlic",
+        "amount": 6,
+        "unit": "g"
+      },
+      {
+        "name": "Dried oregano",
+        "amount": 1,
+        "unit": "g"
+      },
+      {
+        "name": "Ice-cold water",
+        "amount": 65,
+        "unit": "ml"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "medium-italian",
+    "name": "Medium-Spice Italian",
+    "baseMeatGrams": 1000,
+    "meat": [
+      {
+        "name": "Pork, including fat",
+        "amount": 1000,
+        "unit": "g"
+      }
+    ],
+    "ingredients": [
+      {
+        "name": "Kosher salt",
+        "amount": 18,
+        "unit": "g"
+      },
+      {
+        "name": "Black pepper",
+        "amount": 2.2,
+        "unit": "g"
+      },
+      {
+        "name": "Crushed fennel seeds",
+        "amount": 4,
+        "unit": "g"
+      },
+      {
+        "name": "Minced garlic",
+        "amount": 6,
+        "unit": "g"
+      },
+      {
+        "name": "Dried oregano",
+        "amount": 1,
+        "unit": "g"
+      },
+      {
+        "name": "Ice-cold water",
+        "amount": 65,
+        "unit": "ml"
+      },
+      {
+        "name": "Crushed red pepper flakes",
+        "amount": 1,
+        "unit": "g"
+      }
+    ],
+    "notes": [
+      "Gentle heat. Start with half the pepper flakes if you prefer a milder batch. Fry a small test patty before adding more."
+    ]
+  },
+  {
+    "id": "hot-italian",
+    "name": "Hot Italian",
+    "baseMeatGrams": 1000,
+    "meat": [
+      {
+        "name": "Pork, including fat",
+        "amount": 1000,
+        "unit": "g"
+      }
+    ],
+    "ingredients": [
+      {
+        "name": "Kosher salt",
+        "amount": 18,
+        "unit": "g"
+      },
+      {
+        "name": "Black pepper",
+        "amount": 2.2,
+        "unit": "g"
+      },
+      {
+        "name": "Crushed fennel seeds",
+        "amount": 4,
+        "unit": "g"
+      },
+      {
+        "name": "Minced garlic",
+        "amount": 6,
+        "unit": "g"
+      },
+      {
+        "name": "Dried oregano",
+        "amount": 1,
+        "unit": "g"
+      },
+      {
+        "name": "Ice-cold water",
+        "amount": 65,
+        "unit": "ml"
+      },
+      {
+        "name": "Crushed red pepper flakes",
+        "amount": 4,
+        "unit": "g"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "maple-breakfast",
+    "name": "Maple Breakfast",
+    "baseMeatGrams": 907,
+    "meat": [
+      {
+        "name": "Pork, including fat",
+        "amount": 907,
+        "unit": "g"
+      }
+    ],
+    "ingredients": [
+      {
+        "name": "Salt",
+        "amount": 16.3,
+        "unit": "g"
+      },
+      {
+        "name": "Ground black pepper",
+        "amount": 2,
+        "unit": "g"
+      },
+      {
+        "name": "Ground sage",
+        "amount": 2.3,
+        "unit": "g"
+      },
+      {
+        "name": "Dried thyme leaves",
+        "amount": 0.9,
+        "unit": "g"
+      },
+      {
+        "name": "Ground nutmeg",
+        "amount": 0.5,
+        "unit": "g"
+      },
+      {
+        "name": "Pure maple syrup",
+        "amount": 27,
+        "unit": "g"
+      },
+      {
+        "name": "Ice-cold water",
+        "amount": 59,
+        "unit": "ml"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "bratwurst",
+    "name": "German Bratwurst",
+    "baseMeatGrams": 1000,
+    "meat": [
+      {
+        "name": "Pork, including fat",
+        "amount": 1000,
+        "unit": "g"
+      }
+    ],
+    "ingredients": [
+      {
+        "name": "Kosher salt",
+        "amount": 18,
+        "unit": "g"
+      },
+      {
+        "name": "Ground white pepper",
+        "amount": 2,
+        "unit": "g"
+      },
+      {
+        "name": "Ground nutmeg",
+        "amount": 1,
+        "unit": "g"
+      },
+      {
+        "name": "Dried marjoram",
+        "amount": 1.5,
+        "unit": "g"
+      },
+      {
+        "name": "Ground ginger",
+        "amount": 1,
+        "unit": "g"
+      },
+      {
+        "name": "Ice-cold water",
+        "amount": 65,
+        "unit": "ml"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "chorizo",
+    "name": "Mexican Chorizo",
+    "baseMeatGrams": 1000,
+    "meat": [
+      {
+        "name": "Pork, including fat",
+        "amount": 1000,
+        "unit": "g"
+      }
+    ],
+    "ingredients": [
+      {
+        "name": "Kosher salt",
+        "amount": 18,
+        "unit": "g"
+      },
+      {
+        "name": "Ground ancho chile",
+        "amount": 12,
+        "unit": "g"
+      },
+      {
+        "name": "Smoked paprika",
+        "amount": 5,
+        "unit": "g"
+      },
+      {
+        "name": "Minced garlic",
+        "amount": 8,
+        "unit": "g"
+      },
+      {
+        "name": "Dried oregano",
+        "amount": 2,
+        "unit": "g"
+      },
+      {
+        "name": "Ground cumin",
+        "amount": 2,
+        "unit": "g"
+      },
+      {
+        "name": "Black pepper",
+        "amount": 2,
+        "unit": "g"
+      },
+      {
+        "name": "Apple cider vinegar",
+        "amount": 45,
+        "unit": "ml"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "plain",
+    "name": "Plain Base",
+    "baseMeatGrams": 1000,
+    "meat": [
+      {
+        "name": "Pork, including fat",
+        "amount": 1000,
+        "unit": "g"
+      }
+    ],
+    "ingredients": [
+      {
+        "name": "Kosher salt",
+        "amount": 18,
+        "unit": "g"
+      },
+      {
+        "name": "Black pepper",
+        "amount": 2.2,
+        "unit": "g"
+      },
+      {
+        "name": "Ice-cold water",
+        "amount": 65,
+        "unit": "ml"
+      }
+    ],
+    "notes": []
+  },
+  {
+    "id": "boerewors",
+    "name": "Boerewors",
+    "baseMeatGrams": 1000,
+    "meat": [
+      {
+        "name": "Beef chuck",
+        "amount": 700,
+        "unit": "g"
+      },
+      {
+        "name": "Fatty pork shoulder or belly",
+        "amount": 300,
+        "unit": "g"
+      }
+    ],
+    "ingredients": [
+      {
+        "name": "Salt",
+        "amount": 18,
+        "unit": "g"
+      },
+      {
+        "name": "Whole coriander seeds",
+        "amount": 10,
+        "unit": "g"
+      },
+      {
+        "name": "Ground black pepper",
+        "amount": 2.5,
+        "unit": "g"
+      },
+      {
+        "name": "Ground nutmeg",
+        "amount": 1,
+        "unit": "g"
+      },
+      {
+        "name": "Ground cloves",
+        "amount": 0.5,
+        "unit": "g"
+      },
+      {
+        "name": "Ground allspice",
+        "amount": 0.5,
+        "unit": "g"
+      },
+      {
+        "name": "Brown sugar",
+        "amount": 3,
+        "unit": "g"
+      },
+      {
+        "name": "Brown malt vinegar",
+        "amount": 30,
+        "unit": "ml"
+      }
+    ],
+    "notes": [
+      "Toast the coriander, let it cool, then crush it coarsely.",
+      "Use a coarse grinding plate. Stuff into 32–35 mm natural hog casings and leave in a coil.",
+      "The beef and pork amounts include their own fat. Choose cuts that meet your target fat percentage."
+    ]
+  }
+]
