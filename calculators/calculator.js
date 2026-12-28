@@ -1,6 +1,5 @@
 const recipeSelect = document.querySelector("#recipe");
 const weight = document.querySelector("#weight");
-const fat = document.querySelector("#fat");
 const status = document.querySelector("#status");
 const results = document.querySelector("#results");
 const ingredients = document.querySelector("#ingredients");
@@ -20,8 +19,6 @@ function render() {
 
   const recipe = recipes[recipeSelect.selectedIndex];
   const grams = weight.valueAsNumber * gramsPerPound;
-  const fatGrams = grams * Number(fat.value) / 100;
-  const composition = `Target: ${format.format(grams - fatGrams)} g lean meat and ${format.format(fatGrams)} g fat (${fat.value}% fat).`;
   const rows = [...recipe.meat, ...recipe.ingredients].map(({ name, amount, unit }) => {
     const scaled = amount * grams / recipe.baseMeatGrams;
     const quantity = scaled > 0 && scaled < 0.01 ? "<0.01" : format.format(scaled);
@@ -29,7 +26,6 @@ function render() {
   });
 
   document.querySelector("#recipe-name").textContent = recipe.name;
-  document.querySelector("#composition").textContent = composition;
   ingredients.replaceChildren(...rows.map(([name, quantity]) => {
     const row = document.createElement("tr");
     row.insertCell().textContent = name;
@@ -46,8 +42,8 @@ function render() {
   copyText = [
     recipe.name,
     `${weight.value} lb meat`,
-    composition,
     ...rows.map(([name, quantity]) => `${name}: ${quantity}`),
+    "Preparation",
     ...recipe.notes
   ].join("\n");
   results.hidden = false;
@@ -73,7 +69,6 @@ try {
   recipeSelect.disabled = false;
   recipeSelect.addEventListener("change", render);
   weight.addEventListener("input", render);
-  fat.addEventListener("change", render);
   document.querySelector(".batch").addEventListener("submit", event => event.preventDefault());
   document.querySelector("#copy").addEventListener("click", async () => {
     try {

@@ -9,7 +9,7 @@
 
 .batch {
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr;
+  grid-template-columns: 2fr 1fr;
   gap: 1rem;
 }
 
@@ -53,11 +53,6 @@
   white-space: nowrap;
 }
 
-.calculator .muted {
-  color: var(--muted);
-}
-
 @media (max-width: 560px) {
-  .batch { grid-template-columns: 1fr 1fr; }
-  .batch label:first-child { grid-column: 1 / -1; }
+  .batch { grid-template-columns: 1fr; }
 }

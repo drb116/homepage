@@ -42,7 +42,11 @@
         "unit": "ml"
       }
     ],
-    "notes": []
+    "notes": [
+      "Grind the cold pork through the 8 mm coarse plate for a rustic texture.",
+      "Add the seasonings and cold water. Mix until the meat feels tacky and holds together.",
+      "Lightly crush the fennel seeds before mixing to release their aroma."
+    ]
   },
   {
     "id": "medium-italian",
@@ -93,7 +97,9 @@
       }
     ],
     "notes": [
-      "Gentle heat. Start with half the pepper flakes if you prefer a milder batch. Fry a small test patty before adding more."
+      "Grind the cold pork through the 8 mm coarse plate.",
+      "Add the seasonings and cold water. Mix until the meat feels tacky and holds together.",
+      "Start with half the pepper flakes for gentler heat. Fry a small test patty before adding more."
     ]
   },
   {
@@ -144,7 +150,11 @@
         "unit": "g"
       }
     ],
-    "notes": []
+    "notes": [
+      "Grind the cold pork through the 8 mm coarse plate.",
+      "Add the seasonings and cold water. Mix until the meat feels tacky and holds together.",
+      "Distribute the pepper flakes evenly and fry a small test patty to check the heat."
+    ]
   },
   {
     "id": "maple-breakfast",
@@ -194,7 +204,11 @@
         "unit": "ml"
       }
     ],
-    "notes": []
+    "notes": [
+      "Grind the cold pork through the 4.5 mm medium plate.",
+      "Rub the dried thyme leaves between your fingers, then add the seasonings, maple syrup, and cold water. Mix until tacky.",
+      "Shape into small patties or leave loose."
+    ]
   },
   {
     "id": "bratwurst",
@@ -239,7 +253,10 @@
         "unit": "ml"
       }
     ],
-    "notes": []
+    "notes": [
+      "Grind the cold pork through the 3 mm fine plate for a smoother texture.",
+      "Add the seasonings and cold water. Mix until evenly seasoned, tacky, and cohesive, then stuff into links."
+    ]
   },
   {
     "id": "chorizo",
@@ -294,7 +311,11 @@
         "unit": "ml"
       }
     ],
-    "notes": []
+    "notes": [
+      "Grind the cold pork through the 4.5 mm medium plate.",
+      "Stir the spices into the vinegar, then mix into the pork just until evenly seasoned and lightly tacky.",
+      "Leave it loose if you plan to crumble it into tacos or eggs."
+    ]
   },
   {
     "id": "plain",
@@ -324,7 +345,11 @@
         "unit": "ml"
       }
     ],
-    "notes": []
+    "notes": [
+      "Grind the cold pork through the 4.5 mm medium plate.",
+      "Add the salt, pepper, and cold water. Mix until the meat feels tacky and holds together.",
+      "Fry a small test patty if you add your own seasonings."
+    ]
   },
   {
     "id": "boerewors",
@@ -385,9 +410,9 @@
       }
     ],
     "notes": [
-      "Toast the coriander, let it cool, then crush it coarsely.",
-      "Use a coarse grinding plate. Stuff into 32–35 mm natural hog casings and leave in a coil.",
-      "The beef and pork amounts include their own fat. Choose cuts that meet your target fat percentage."
+      "Toast the coriander seeds, let them cool, then crush them coarsely.",
+      "Grind the cold beef and pork through the 8 mm coarse plate. Add the seasonings and vinegar, then mix just until slightly tacky.",
+      "Stuff into 32–35 mm natural hog casings and leave in one coil."
     ]
   }
 ]
